@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="HomeStyle.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="parent">
+
+<header>
+        <i class="fa-solid fa-bars menu-icon" onclick="toggleMenu()"></i>
+    <ul class="list">
+        <li><a href="../Home/index.html" target="_blank">Home</a></li>
+        <li><a href="../About/About.html" target="_blank">About</a></li>
+        <li><a href="../products/product.html" target="_blank">products</a></li>
+        <li><a href="../Offers/Offers.html" target="_blank">Offers</a></li>
+    </ul>
+
+</header>
+
+<nav class="nav-login">
+    <button><a href="../Login/Login.html" target="_blank">login</a></button>
+</nav>
+
+<main>
+    <h1>مركز عمرو وامير</h1>
+    <h2>وجهتك الأولى في عالم الجوالات والتقنية</h2>
+    <p>نوفر احدث الجوالات والاكسسوارات و صيانه والعروض الحصرية بأفضل الأسعار</p>
+</main>
+
+<section class="cards">
+    <div class="card">
+        <i class="fa-solid fa-mobile-screen"></i>
+        <h3>أحدث الجوالات</h3>
+        <p>أجهزة أصلية مع ضمان</p>
+    </div>
+    <div class="card">
+        <i class="fa-solid fa-screwdriver-wrench"></i>
+        <h3>صيانة احترافية</h3>
+        <p>صيانة سريعة وبجودة عالية</p>
+    </div>
+    <div class="card">
+        <i class="fa-solid fa-tags"></i>
+        <h3>عروض مميزة</h3>
+        <p>خصومات مستمرة</p>
+    </div>
+    <div class="card">
+        <i class="fa-solid fa-users"></i>
+        <h3>ثقة العملاء</h3>
+        <p>خبرة سنوات طويلة</p>
+    </div>
+</section>
+
+<footer>
+    <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-snapchat-ghost"></i></a>
+    </div>
+</footer>
+
+</div>
+
+<script>
+function toggleMenu(){
+    document.querySelector('.list').classList.toggle('show');
+}
+</script>
+
+</body>
+</html>

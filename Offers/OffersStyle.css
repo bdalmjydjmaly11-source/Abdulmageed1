@@ -1,0 +1,96 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+    background: linear-gradient(135deg,#121212,#1a1a1a);
+    color: aliceblue;
+    display: flex;
+    flex-direction: column;
+    font-family: sans-serif;
+}
+
+h1{
+    padding: 25px 0;
+    text-align: center;
+}
+
+.container{
+    flex: 1;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px;
+}
+
+.card{
+    width: 220px;
+    height: 330px;
+    background-color: #1f1f1f;
+    border-radius: 14px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: 0.4s;
+}
+
+.card img{
+    width: 100%;
+    height: 45%;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 20px 45px rgba(0,0,0,0.6);
+}
+
+.offers1{
+    text-decoration: line-through;
+    background: crimson;
+    border-radius: 8px;
+    padding: 4px 0;
+}
+
+.card p{
+    font-size: 18px;
+}
+
+button{
+    width: 75%;
+    margin: 0 auto;
+    padding: 8px 0;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover{
+    background-color: darkturquoise;
+}
+
+a{
+    color: #000;
+    text-decoration: none;
+    display: block;
+}
+
+@media (max-width: 900px){
+    .card{
+        width: 45%;
+    }
+}
+
+@media (max-width: 600px){
+    .card{
+        width: 90%;
+        height: 340px;
+    }
+}

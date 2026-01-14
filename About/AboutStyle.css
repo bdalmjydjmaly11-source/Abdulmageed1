@@ -1,0 +1,164 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Cairo', sans-serif;
+    font-size: 20px;
+    background: linear-gradient(135deg,#121212,#1a1a1a);
+    color: aliceblue;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: rgba(0,0,0,0.5);
+    position: relative;
+}
+
+header .logo{
+    font-weight: 600;
+    font-size: 20px;
+}
+
+header ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+header ul li a{
+    text-decoration: none;
+    color: aliceblue;
+    transition: 0.3s;
+}
+
+header ul li a:hover{
+    transform: scale(1.2);
+    color: #00e5ff;
+}
+
+.menu-toggle{
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+}
+
+.menu-toggle span{
+    height: 3px;
+    width: 25px;
+    background: #fff;
+    border-radius: 2px;
+    transition: 0.3s;
+}
+
+.nav-list.active{
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background: rgba(0,0,0,0.9);
+    width: 100%;
+    padding: 15px 0;
+    z-index: 10;
+}
+
+.nav-list.active li{
+    text-align: center;
+    margin: 10px 0;
+}
+
+
+.intro{
+    text-align: center;
+    margin: 20px 0;
+    line-height: 1.5;
+}
+
+
+main{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px;
+}
+
+.card{
+    height: 220px;
+    width: 160px;
+    background-color: #1f1f1f;
+    padding: 10px;
+    text-align: center;
+    border-radius: 12px;
+    font-size: 18px;
+    transition: 0.8s ease;
+}
+
+.card img{
+    width: 100%;
+    height: 60%;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.card:hover{
+    transform: translateY(-8px);
+    border: solid 1px black;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+
+footer{
+    text-align: center;
+    padding: 15px 0;
+    font-size: 16px;
+}
+
+@media screen and (max-width: 768px){
+    header ul{
+        display: none;
+        flex-direction: column;
+        background: #1f1f1f;
+        position: absolute;
+        top: 60px;
+        width: 100%;
+        text-align: center;
+        gap: 15px;
+        padding: 20px 0;
+    }
+      header ul.show{
+        display: flex;
+    }
+    .menu-toggle{
+       display: flex;
+    }
+    .card{
+        width: 45%;
+        height: 300px;
+    }
+
+    body{
+        font-size: 18px;
+    }
+}
+
+@media screen and (max-width: 480px){
+    .card{
+        width: 90%;
+    }
+
+    body{
+        font-size: 16px;
+    }
+}
